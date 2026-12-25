@@ -39,6 +39,15 @@ cats <- data.frame(coat = c("calico", "black", "tabby"),
                     likes_catnip = c(1, 0, 1))
 ```
 
+If you skipped the project setup, you may still need a `data` directory.
+The following code creates it only if it is missing:
+
+```{r}
+if (!dir.exists("data")) {
+    dir.create("data")
+}
+```
+
 We can now save `cats` as a CSV file. It is good practice to call the argument
 names explicitly so the function knows what default values you are changing. Here we
 are setting `row.names = FALSE`. Recall you can use `?write.csv` to pull
