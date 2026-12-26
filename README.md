@@ -7,10 +7,14 @@
 # R for Reproducible Scientific Analysis
 
 An introduction to R for non-programmers using the [Gapminder][gapminder] data.
-Please see [https://swcarpentry.github.io/r-novice-gapminder](https://swcarpentry.github.io/r-novice-gapminder) for a rendered version of this material,
-[the lesson template documentation][lesson-example]
-for instructions on formatting, building, and submitting material,
-or run `make` in this directory for a list of helpful commands.
+Please see [https://swcarpentry.github.io/r-novice-gapminder](https://swcarpentry.github.io/r-novice-gapminder) for a rendered version of this material.
+
+## Previewing lesson changes locally
+
+Follow the [Carpentries Workbench guide][workbench-editing] to set up the
+Workbench for editing an existing lesson. From the root of this repository,
+run `sandpaper::build_lesson()` in R to build the lesson. The lesson dependency
+lockfile is in `renv/profiles/lesson-requirements/renv.lock`.
 
 The goal of this lesson is to teach novice programmers to write modular code
 and best practices for using R for data analysis. R is commonly used in many
@@ -45,7 +49,7 @@ Previous Maintainers:
 - Tom Wright
 
 [gapminder]: https://www.gapminder.org/
-[lesson-example]: https://carpentries.github.io/lesson-example
+[workbench-editing]: https://carpentries.github.io/sandpaper-docs/editing.html
 [zimmerman_naupaka]: https://carpentries.org/maintainers/#naupaka
 [mawdsley_david]: https://carpentries.org/maintainers/#mawds
 [oliver_jeffrey]: https://carpentries.org/maintainers/#jcoliver
