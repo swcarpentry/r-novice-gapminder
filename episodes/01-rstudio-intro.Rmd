@@ -528,6 +528,11 @@ You can use `rm` to delete objects you no longer need:
 rm(x)
 ```
 
+For example, after checking a temporary data frame named `preview`, you can
+run `rm(preview)` to remove it from your Environment pane while keeping the
+objects you still need. This removes the object from your R session. It
+does not delete the CSV file it came from.
+
 If you have lots of things in your environment and want to delete all of them,
 you can pass the results of `ls` to the `rm` function:
 
