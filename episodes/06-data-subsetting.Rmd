@@ -597,6 +597,18 @@ used to subset lists. We've already seen these when learning about atomic vector
 Using `[` will always return a list. If you want to *subset* a list, but not
 *extract* an element, then you will likely use `[`.
 
+:::::::::::::::::::::::::::::::::::::::::  callout
+
+## Tip: Built-in datasets in R
+
+In the example below we use `mtcars`, one of several example datasets built into
+R (through the `datasets` package that is loaded automatically when R starts).
+Because `mtcars` is built in, you can use it directly without creating or reading
+it from a file first. Run `data()` to view the full list of built-in datasets
+available in your R session, or `?mtcars` to read its documentation.
+
+::::::::::::::::::::::::::::::::::::::::::::::::::
+
 ```{r}
 xlist <- list(a = "Software Carpentry", b = 1:10, data = head(mtcars))
 xlist[1]
