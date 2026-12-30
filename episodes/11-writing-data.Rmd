@@ -108,12 +108,23 @@ write.table(aust_subset,
 )
 ```
 
-Let's switch back to the shell to take a look at the data to make sure it looks
-OK:
+Let's take a look at the first few lines of the written file to make sure it
+looks OK. You can open `cleaned-data/gapminder-aus.csv` in a plain text editor
+(or click it in RStudio's **Files** pane and choose **View File**), or inspect
+the raw text directly from R with `readLines`:
 
-```{r, engine="bash"}
-head cleaned-data/gapminder-aus.csv
+```{r}
+cat(readLines("cleaned-data/gapminder-aus.csv", n = 6), sep = "\n")
 ```
+
+::::: instructor
+
+If your learners have already completed the Unix Shell lesson, you can also
+point out that they can inspect the start of the file from the RStudio Terminal
+using `head cleaned-data/gapminder-aus.csv`, which is especially handy for very
+large files.
+
+::::::::::::::::
 
 Hmm, that's not quite what we wanted. Where did all these
 quotation marks come from? Also the row numbers are
@@ -140,10 +151,10 @@ write.table(
 )
 ```
 
-Now lets look at the data again using our shell skills:
+Now let's inspect the file again to verify the updated output:
 
-```{r, engine="bash"}
-head cleaned-data/gapminder-aus.csv
+```{r}
+cat(readLines("cleaned-data/gapminder-aus.csv", n = 6), sep = "\n")
 ```
 
 That looks better!
